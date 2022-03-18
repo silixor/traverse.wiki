@@ -19,3 +19,8 @@ The configs can be found in these locations:
 	* /traverse/config/logger
 
 Each config has its page dedicated to explaining each configuration inside of it. Please refer to those for changing the settings to meet your needs. 
+
+The calling structure of these configs are:
+![image](https://user-images.githubusercontent.com/27970601/159078245-fac19360-8f40-4ec2-a85b-20bf43589b0d.png)
+
+
