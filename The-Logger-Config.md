@@ -23,4 +23,5 @@ Note: For email settings to work you may need to allow “unsecure” apps to us
 
 
 Example of a logger config:
+
 ![image](https://user-images.githubusercontent.com/27970601/160211577-71edfc96-27f4-4703-9907-fe2cb1ea2d3c.png)
