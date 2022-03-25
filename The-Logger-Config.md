@@ -18,7 +18,9 @@ This config controls settings for the logging module of the framework.
   * userMentions: A list/array of users you want to be mentioned when posting this message to get their attention.
 
 
+
 Note: For email settings to work you may need to allow “unsecure” apps to use the email account you choose, this is especially true for Gmail. It is always suggested to use an email with a company name reserved just for automation.
+
 
 Example of a logger config:
 ![image](https://user-images.githubusercontent.com/27970601/160211577-71edfc96-27f4-4703-9907-fe2cb1ea2d3c.png)
