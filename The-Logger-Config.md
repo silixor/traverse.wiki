@@ -12,11 +12,6 @@ This config controls settings for the logging module of the framework.
   * smtpPort: Self-explanatory, the most popular port is 465
 - **logHistory**:
   * daysToKeep: How many days should the logs be kept for? Any logs older than the specified days are deleted based on the directory in the setting “logsFolder”
-
-
-Example of a logger config:
-![image](https://user-images.githubusercontent.com/27970601/160211577-71edfc96-27f4-4703-9907-fe2cb1ea2d3c.png)
-
 - **slack**:
   * bearerToken: The bearer token given to you on the slack platform. You get this by creating an app using your slack account.
   * channels: What channels would you like log messages to be sent to? List them in this array. 
@@ -24,3 +19,6 @@ Example of a logger config:
 
 
 Note: For email settings to work you may need to allow “unsecure” apps to use the email account you choose, this is especially true for Gmail. It is always suggested to use an email with a company name reserved just for automation.
+
+Example of a logger config:
+![image](https://user-images.githubusercontent.com/27970601/160211577-71edfc96-27f4-4703-9907-fe2cb1ea2d3c.png)
