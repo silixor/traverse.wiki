@@ -54,3 +54,6 @@ As you can see, our name variable is now removed and we added the code self.test
 When you execute this again you will now get 10 executed tests. This is because the framework automatically took the configurations and executed each config per test in the test run. Since we declared 5 names and had 2 tests, 5 X 2 = 10. This can be scaled to hundreds of tests as you build large test packs for your product. 
   
 ![image](https://user-images.githubusercontent.com/27970601/160276866-cf150ec5-912d-4b10-b222-f8698cb3c79e.png)
+
+  
+These tests are part of the default tests shipped in the source code. You can refer to them under the tests directory. This tutorial is called "tutorial_agify"
