@@ -35,6 +35,7 @@ Our test is very basic, we start off with some apples and oranges. During execut
 
 ## Execute our new test
 Now we are ready to run our test. If you follow all the initial setup steps you should have a default.json file under your test runs directory, like below:
+ 
 ![image](https://user-images.githubusercontent.com/27970601/160272994-b0e6c17e-1476-4033-ae46-4db62fdbdae6.png)
 
 Let's open that file and add our new test to it. To add more context we are planning to execute this via VS Codes debugging interface. If you do not use VS Code other code editors will have their own debugging methods, if you are running this without a code editor then it can be executed via the terminal/CMD.
@@ -44,5 +45,6 @@ Let's open that file and add our new test to it. To add more context we are plan
 
 
 Now all that is left is to execute your test. I do this via VS Codes debugging interface (see below). If you followed the setup steps you will have a similar setup and should see the correlation. 
+ 
 ![image](https://user-images.githubusercontent.com/27970601/160273206-63161ac3-acba-4f5b-9c06-ce6af1d5f954.png)
 
