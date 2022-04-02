@@ -43,12 +43,12 @@ I will not go into each detail on selenium and the driver, instead, I am going t
 ![image](https://user-images.githubusercontent.com/27970601/161381471-d1971859-b6c1-4597-a149-aaa88d93133d.png)
 
 
-So what has happened? First and easiest, I added a doc string (description) for the test. You can see this on line 18. On line 20 we launch the URL for swaglabs. Line 21 is going to wait for the login button to be visible. Line 24 and 25 are filling in the username and password field. Line 26 will click the login button. 
+So what has happened? First and easiest, I added a docstring (description) for the test. You can see this on line 18. On line 20 we launch the URL for swaglabs. Line 21 is going to wait for the login button to be visible. Line 24 and 25 are filling in the username and password fields. Line 26 will click the login button. 
 
-Finally line 29 is going to wait for the products heading so we know the homepage loaded (a way of assertion) and then take a screenshot for proof our test completed. 
+Finally, line 29 is going to wait for the products heading so we know the homepage loaded (a way of an assertion) and then take a screenshot for proof our test is completed. 
 
 ### Test our test!
-Lets execute this to see if it runs as expected. If you already followed the setup steps for Traverse then all you need to do is open your test run .json file and add our new test into it (see below for mine). Then execute in debugging mode (VS Code) and watch the automation do its tricks. 
+Let's execute this to see if it runs as expected. If you already followed the setup steps for Traverse then all you need to do is open your test run .json file and add our new test into it (see below for mine). Then execute in debugging mode (VS Code) and watch the automation do its tricks. 
   
 ![image](https://user-images.githubusercontent.com/27970601/161383736-98e8e4e5-c01e-4750-a8ee-c822446c6df2.png)
 
@@ -68,21 +68,22 @@ Picking up from building a test quick & dirty, we had captured a few hooks to wo
 * loginBtn = "`login-button`" <- This is an ID
 * productsHeading = "`//span[contains(text(), 'Products')]`" <- This is an Xpath
   
-With this information on hand we go to the driver directory in Traverse. This is /traverse/driver. 
+With this information on hand, we go to the driver directory in Traverse. This is /traverse/driver. 
 
 We want to go inside the 'hooks' folder. There you will find an example hook file. Let's copy-paste it into this directory to create a duplicate. Rename it "swaglabs". 
 
 Inside we have 3 example hooks, but we are going to replace these hooks with our newly found hooks on the swaglabs website. Below is the file after I am done adding my hooks:
   
-![image](https://user-images.githubusercontent.com/27970601/160498110-889a1c10-98d8-4ff9-af98-459e5e5c2793.png)
+![image](https://user-images.githubusercontent.com/27970601/161384418-b3fe9b11-2a89-4ff5-8c15-ac169c2be2e9.png)
 
-To make our test use the hooks file instead of the hard coded values we used, first we must add on line 13 an additional parameter to DriverActions, this is going to be the name of your hook file. 
 
-Then we need to change each driver call on lines 21, 24, 25, 26 and 29. We are going to remove the locate by and the actual ID and XPaths and replace it with 1 parameter which will be the "key" in the hook file. For example if we want to click on login, we will not write: `self.driver.select_element('login-button', LocateBy.ID)` but instead we will write it as: `self.driver.select_element('signIn_btn')`. Notice the relation now, we are only giving the name of the key inside the hook file and we name this whatever we want. This gives us the power to make our own naming conventions and allow the tests to reference that instead of a hard coded value so when a developer makes a change all we need to do is update the hook file and the tests require no updates. 
+To make our test use the hooks file instead of the hardcoded values we used, first we must add on line 13 an additional parameter to DriverActions, this is going to be the name of your hook file. 
+
+Then we need to change each driver call on lines 21, 24, 25, 26 and 29. We are going to remove the locate by and the actual ID and XPaths and replace it with 1 parameter which will be the "key" in the hook file. For example if we want to click on login, we will not write: `self.driver.select_element('login-button', LocateBy.ID)` but instead we will write it as: `self.driver.select_element('signIn_btn')`. Notice the relation now, we are only giving the name of the key inside the hook file and we name this whatever we want. This gives us the power to make our own naming conventions and allow the tests to reference that instead of a hardcoded value so when a developer makes a change all we need to do is update the hook file and the tests require no updates. 
   
 ![image](https://user-images.githubusercontent.com/27970601/161384347-3dc18ccf-197a-4812-9f1f-71ed313e607b.png)
 
-You may notice the LocateBy has been removed from the imports as well. Additionally the fill in field methods for the driver has 2 parameters. The methods in the framework do have helper text so just check what arguments a method may need.
+You may notice the LocateBy has been removed from the imports as well. Additionally, the fill-in field methods for the driver has 2 parameters. The methods in the framework do have helper text so just check what arguments a method may need.
 
 As a  final check, we add this to our test run if you have not done so already, then execute and see the results:
   
