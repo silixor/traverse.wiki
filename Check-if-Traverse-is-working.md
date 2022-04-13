@@ -20,7 +20,8 @@ This assumes you used the example files without changing anything in them. What 
 ### Now we can confidently execute traverse and see the result
 8. Open your terminal or cmd
 9. Navigate to the root directory/folder of traverse
-10. Execute the command “traverse.py -C default -T default
+10. Execute the command “`traverse.py -C default -T default`"
+
     a. Note MAC may differ similar to the commands used in the setup process.
 
 
